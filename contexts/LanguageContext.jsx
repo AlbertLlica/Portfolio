@@ -1,47 +1,34 @@
 "use client";
 
-import React, { createContext, useContext, useEffect, useState } from "react";
+import React, { createContext, useContext } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import en from "../locales/en.json";
 import es from "../locales/es.json";
+import { defaultLocale, isLocale, localizePath, LOCALE_COOKIE, stripLocale } from "../lib/i18n";
 
 const translations = { en, es };
 
 const LanguageContext = createContext({
-  lang: "en",
+  lang: defaultLocale,
   t: (key) => key,
   changeLanguage: () => {},
+  localize: (path) => path,
 });
 
-export const LanguageProvider = ({ children }) => {
-  const [lang, setLang] = useState("en");
-
-  useEffect(() => {
-    // read stored preference
-    try {
-      const stored = localStorage.getItem("lang");
-      if (stored && translations[stored]) {
-        setLang(stored);
-      }
-    } catch (e) {
-      // ignore
-    }
-  }, []);
+// The language comes from the URL (/en/..., /es/...), so every page is
+// rendered on the server already in the right language.
+export const LanguageProvider = ({ lang, children }) => {
+  const router = useRouter();
+  const pathname = usePathname();
 
   const changeLanguage = (newLang) => {
-    if (translations[newLang]) {
-      setLang(newLang);
-      try {
-        localStorage.setItem("lang", newLang);
-      } catch (e) {
-        // ignore
-      }
-      // update document lang attribute
-      if (typeof document !== "undefined") {
-        document.documentElement.lang = newLang;
-      }
-    }
+    if (!isLocale(newLang) || newLang === lang) return;
+    // remember the choice so "/" redirects to it next time
+    document.cookie = `${LOCALE_COOKIE}=${newLang}; path=/; max-age=31536000; samesite=lax`;
+    router.push(localizePath(stripLocale(pathname), newLang));
   };
 
+  // returns strings, arrays or objects stored under a dotted key
   const t = (key) => {
     const parts = key.split(".");
     let val = translations[lang];
@@ -52,14 +39,10 @@ export const LanguageProvider = ({ children }) => {
     return val != null ? val : key;
   };
 
-  useEffect(() => {
-    if (typeof document !== "undefined") {
-      document.documentElement.lang = lang;
-    }
-  }, [lang]);
+  const localize = (path) => localizePath(path, lang);
 
   return (
-    <LanguageContext.Provider value={{ lang, changeLanguage, t }}>
+    <LanguageContext.Provider value={{ lang, changeLanguage, t, localize }}>
       {children}
     </LanguageContext.Provider>
   );

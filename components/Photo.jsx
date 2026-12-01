@@ -13,23 +13,19 @@ const Photo = () => {
         overflow-hidden
         rounded-full
 
-        /* mobile */
-        w-[70vw]
-        sm:w-[380px]
-
-        /* tablet */
-        md:w-[420px]
-
-        /* desktop equilibrado */
-        lg:w-[520px]
-        xl:w-[600px]
+        w-[64vw]
+        max-w-[300px]
+        sm:max-w-none
+        sm:w-[340px]
+        lg:w-[400px]
+        xl:w-[460px]
       "
     >
       <motion.div
         initial={{ opacity: 0 }}
         animate={{
           opacity: 1,
-          transition: { delay: 2, duration: 0.4, ease: "easeIn" },
+          transition: { delay: 1, duration: 0.4, ease: "easeIn" },
         }}
         className="w-full h-full"
       >
@@ -38,7 +34,7 @@ const Photo = () => {
           initial={{ opacity: 0 }}
           animate={{
             opacity: 1,
-            transition: { delay: 2.4, duration: 0.4, ease: "easeInOut" },
+            transition: { delay: 1.2, duration: 0.4, ease: "easeInOut" },
           }}
           className="absolute inset-0"
         >
@@ -55,6 +51,7 @@ const Photo = () => {
         {/* Animated circle */}
         <motion.svg
           className="absolute inset-0 w-full h-full pointer-events-none"
+          aria-hidden="true"
           fill="transparent"
           viewBox="0 0 506 506"
           xmlns="http://www.w3.org/2000/svg"

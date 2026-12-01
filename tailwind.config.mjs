@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+const config = {
     darkMode: ["class"],
     content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
@@ -19,15 +19,21 @@ export default {
 		xl: "1200px",
 	},
 	fontFamily: {
-		primary: "var(--font-jetbrainsMono)",
+		// headings, numbers and accents
+		primary: ["var(--font-jetbrainsMono)", "ui-monospace", "monospace"],
+		// long-form text (better readability than monospace)
+		sans: ["var(--font-inter)", "ui-sans-serif", "system-ui", "sans-serif"],
 	},
   	extend: {
   		colors: {
   			primary: "#1c1c22",
+			surface: {
+				DEFAULT: "#232329",
+				hover: "#2a2a31",
+			},
 			accent: {
 				DEFAULT: "#00ff99",
-				hover: "00e187",
-				
+				hover: "#00e187",
 			}
   		},
   		borderRadius: {
@@ -39,3 +45,5 @@ export default {
   },
   plugins: [require("tailwindcss-animate")],
 };
+
+export default config;

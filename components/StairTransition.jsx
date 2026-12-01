@@ -13,8 +13,9 @@ const StairTransition = () => {
   <>
     <AnimatePresence mode= "wait">
       <div key={pathname}>
+        {/* hidden (via CSS, so SSR markup stays identical) for users who prefer reduced motion */}
         <div className="h-screen w-screen fixed top-0 left-0 right-0 
-        pointer-events-none z-40 flex">
+        pointer-events-none z-40 flex motion-reduce:hidden">
           <Stairs />
         </div>
 

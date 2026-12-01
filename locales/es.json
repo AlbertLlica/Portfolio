@@ -1,10 +1,21 @@
 {
+  "meta": {
+    "title": "Albert Llica – Desarrollador Full-Stack, Flutter y Data | Arequipa",
+    "description": "Portafolio de Albert Llica, desarrollador de software de Arequipa, Perú: desarrollo web con Next.js y React, apps móviles con Flutter, cloud e IoT en Google Cloud, y análisis de datos con IA."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página que buscas no existe o fue movida.",
+    "back": "Volver al inicio"
+  },
   "nav": {
     "home": "Inicio",
     "services": "Servicios",
     "resume": "Currículum",
     "work": "Trabajo",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "skipToContent": "Saltar al contenido"
   },
   "header": {
     "hireMe": "Contrátame",
@@ -14,7 +25,9 @@
     "profession": "Desarrollador de software",
     "greeting": "Hola, soy",
     "intro": "Apasionado por crear soluciones digitales innovadoras, combinando habilidades en desarrollo web, móvil y análisis de datos con tecnologías de vanguardia.",
-    "downloadCV": "Descargar CV"
+    "downloadCV": "Descargar CV",
+    "available": "Disponible para nuevos proyectos",
+    "viewWork": "Ver proyectos"
   },
   "services": {
     "items": [
@@ -42,7 +55,8 @@
         "description": "Realizo análisis de datos, visualizaciones y modelos de machine learning/deep learning para extraer información valiosa y automatizar procesos.",
         "href": "/contact"
       }
-    ]
+    ],
+    "cta": "Solicitar este servicio"
   },
   "resume": {
     "tabs": {
@@ -55,13 +69,34 @@
       "title": "Sobre mí",
       "description": "Egresado de Ciencias de la Computación con sólida formación en desarrollo de software, estructuras de datos, algoritmos y redes. Con especial interés en Cloud Computing, Data Science, Inteligencia Artificial Generativa y Desarrollo Web. He desarrollado proyectos académicos y profesionales aplicando tecnologías modernas para resolver problemas reales, con enfoque en soluciones escalables e innovadoras. Becario del programa PRONABEC, formando parte del tercer grupo con mejores calificaciones de mi universidad, lo que refleja mi compromiso con la excelencia y el aprendizaje continuo.",
       "info": [
-        { "fieldName": "Nombre", "fieldValue": "Albert Llica" },
-        { "fieldName": "Teléfono", "fieldValue": "(+51) 971461734" },
-        { "fieldName": "Experiencia", "fieldValue": "2 años" },
-        { "fieldName": "Correo electrónico", "fieldValue": "albertllica@gmail.com" },
-        { "fieldName": "Nacionalidad", "fieldValue": "Peruano" },
-        { "fieldName": "Freelance", "fieldValue": "Disponible" },
-        { "fieldName": "Idiomas", "fieldValue": "Español, Inglés" }
+        {
+          "fieldName": "Nombre",
+          "fieldValue": "Albert Llica"
+        },
+        {
+          "fieldName": "Teléfono",
+          "fieldValue": "(+51) 971 461 834"
+        },
+        {
+          "fieldName": "Experiencia",
+          "fieldValue": "Desde 2023"
+        },
+        {
+          "fieldName": "Correo electrónico",
+          "fieldValue": "albertllica@gmail.com"
+        },
+        {
+          "fieldName": "Nacionalidad",
+          "fieldValue": "Peruano"
+        },
+        {
+          "fieldName": "Freelance",
+          "fieldValue": "Disponible"
+        },
+        {
+          "fieldName": "Idiomas",
+          "fieldValue": "Español, Inglés"
+        }
       ]
     },
     "experience": {
@@ -175,18 +210,42 @@
       "title": "Habilidades",
       "description": "Cuento con sólidas soft skills como liderazgo, trabajo en equipo, pensamiento crítico, adaptabilidad, aprendizaje continuo, comunicación efectiva y una fuerte capacidad analítica orientada a la resolución de problemas. He participado en diversos proyectos tanto de manera independiente como colaborativa, donde he desarrollado experiencia en frontend, backend y full-stack, además de trabajar en la gestión de bases de datos, el desarrollo de APIs y el uso de tecnologías de computación en la nube, lo que me permite adaptarme con facilidad a distintos entornos y retos técnicos.",
       "skilllist": [
-        { "name": "HTML5" },
-        { "name": "CSS3" },
-        { "name": "JavaScript" },
-        { "name": "React" },
-        { "name": "Tailwind CSS" },
-        { "name": "Next.js" },
-        { "name": "Node.js" },
-        { "name": "Figma" },
-        { "name": "Python" },
-        { "name": "FastAPI" },
-        { "name": "Flutter" },
-        { "name": "C++" }
+        {
+          "name": "HTML5"
+        },
+        {
+          "name": "CSS3"
+        },
+        {
+          "name": "JavaScript"
+        },
+        {
+          "name": "React"
+        },
+        {
+          "name": "Tailwind CSS"
+        },
+        {
+          "name": "Next.js"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "Figma"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "FastAPI"
+        },
+        {
+          "name": "Flutter"
+        },
+        {
+          "name": "C++"
+        }
       ]
     }
   },
@@ -207,7 +266,17 @@
         "other": "Otro"
       },
       "message": "Tu mensaje aquí...",
-      "send": "Enviar mensaje"
+      "send": "Enviar por WhatsApp",
+      "optional": "opcional",
+      "messageLabel": "Mensaje",
+      "whatsappNote": "Se abrirá WhatsApp con tu mensaje listo para enviar."
+    },
+    "whatsapp": {
+      "greeting": "Hola, soy",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "service": "Servicio",
+      "message": "Mensaje"
     },
     "info": {
       "phone": "Teléfono",
@@ -215,12 +284,24 @@
       "address": "Dirección"
     }
   },
-  "stats": [
-    { "num": 2, "text": "Años de experiencia" },
-    { "num": 10, "text": "Proyectos completados" },
-    { "num": 8, "text": "Tecnologías dominadas" },
-    { "num": 500, "text": "Commits de código" }
-  ],
+  "stats": {
+    "years": {
+      "num": 3,
+      "text": "Años de experiencia"
+    },
+    "repos": {
+      "num": 41,
+      "text": "Repositorios públicos"
+    },
+    "commits": {
+      "num": 182,
+      "text": "Commits públicos"
+    },
+    "tech": {
+      "num": 12,
+      "text": "Tecnologías"
+    }
+  },
   "work": {
     "project": "Proyecto",
     "categories": {
@@ -234,43 +315,122 @@
     "tooltip": {
       "github": "Repositorio de GitHub"
     },
+    "prevProject": "Proyecto anterior",
+    "nextProject": "Proyecto siguiente",
     "items": [
       {
         "num": "01",
         "category": "data",
-        "title": "Proyecto 1",
+        "title": "Dashboard de Imputación de Calidad del Aire",
         "description": "Visualizador de imputación de datos en series temporales multivariables con datos de calidad del aire usando modelos de Deep Learning",
         "image": "/assets/work/AQI.png",
         "github": "https://github.com/AlbertLlica/AirQuality-Imputation-Dashboard",
-        "stack": [{"name": "Next.js"}, {"name": "Python"}, {"name": "Echarts"}]
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "Python"
+          },
+          {
+            "name": "Echarts"
+          }
+        ]
       },
       {
         "num": "02",
         "category": "fullstack",
-        "title": "Proyecto 2",
+        "title": "Planificación de Horarios – Escuela de Estadística UNSA",
         "description": "Dashboard de administración de horarios y usuarios en la Escuela de Estadística de la Universidad Nacional de San Agustín de Arequipa",
         "image": "/assets/work/Estadistica.png",
         "github": "https://github.com/fm1299/SchedulePlanning-front",
-        "stack": [{"name": "Next.js"}, {"name": "FastAPI"}, {"name": "PostgreSQL"}]
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "FastAPI"
+          },
+          {
+            "name": "PostgreSQL"
+          }
+        ]
       },
       {
         "num": "03",
         "category": "cloud",
-        "title": "Proyecto 3",
+        "title": "Arquitectura IoT Edge-Fog-Cloud",
         "description": "Este proyecto desarrolla una arquitectura IoT distribuida basada en Edge, Fog y Cloud Serverless, donde los sensores simulados generan datos que son procesados localmente y enviados de forma segura a la nube para análisis con inteligencia artificial. El backend se ejecuta en Google Cloud Run, almacena datos en BigQuery y Google Cloud Storage, e integra interfaces web y móvil, todo gestionado mediante infraestructura como código con Terraform.",
         "image": "/assets/work/cloud.png",
         "github": "https://github.com/AlbertLlica/IoT-Cloud-Fog-Computing",
-        "stack": [{"name": "Python"}, {"name": "GCP"}, {"name": "Next.js"}, {"name": "Flutter"}, {"name": "Terraform"}]
+        "stack": [
+          {
+            "name": "Python"
+          },
+          {
+            "name": "GCP"
+          },
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "Flutter"
+          },
+          {
+            "name": "Terraform"
+          }
+        ]
       },
       {
         "num": "04",
         "category": "mobile",
-        "title": "Proyecto 4",
+        "title": "App IoT Detector de Incendios",
         "description": "App Flutter (web/móvil) que se conecta a HiveMQ vía MQTT para capturar fotos y audio, subirlos a Google Cloud Storage y mostrar las URLs, con previsualización en móvil; requiere Flutter 3.10+, permisos de cámara, micrófono e internet, usando service account solo para pruebas.",
         "image": "/assets/work/mobile.png",
         "github": "https://github.com/AlbertLlica/IoT-app-fire-detector",
-        "stack": [{"name": "Python"}, {"name": "GCP"}, {"name": "Next.js"}, {"name": "Flutter"}, {"name": "Terraform"}]
+        "stack": [
+          {
+            "name": "Python"
+          },
+          {
+            "name": "GCP"
+          },
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "Flutter"
+          },
+          {
+            "name": "Terraform"
+          }
+        ]
       }
-    ]
+    ],
+    "viewCode": "Ver código",
+    "viewDemo": "Ver demo"
+  },
+  "pages": {
+    "services": {
+      "eyebrow": "Servicios",
+      "title": "Cómo puedo ayudarte",
+      "subtitle": "De la idea a producción: aplicaciones web y móviles, infraestructura en la nube y análisis de datos con herramientas modernas."
+    },
+    "resume": {
+      "eyebrow": "Currículum",
+      "title": "Experiencia y formación",
+      "subtitle": "Mi trayectoria profesional, formación, habilidades técnicas y un poco sobre mí."
+    },
+    "work": {
+      "eyebrow": "Portafolio",
+      "title": "Proyectos destacados",
+      "subtitle": "Una selección de proyectos web, móviles, cloud y de datos. Cada uno enlaza a su código fuente."
+    },
+    "contact": {
+      "eyebrow": "Contacto"
+    }
+  },
+  "footer": {
+    "location": "Arequipa, Perú"
   }
 }
