@@ -325,6 +325,7 @@
         "description": "Visualizador de imputación de datos en series temporales multivariables con datos de calidad del aire usando modelos de Deep Learning",
         "image": "/assets/work/AQI.png",
         "github": "https://github.com/AlbertLlica/AirQuality-Imputation-Dashboard",
+        "demo": "https://airquality-imputation-dashboard.vercel.app",
         "stack": [
           {
             "name": "Next.js"
