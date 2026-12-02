@@ -28,7 +28,13 @@ const ProjectCard = ({ project, t }) => (
         <span className="font-primary text-sm text-white/30">{project.num}</span>
       </div>
       <h2 className="h3">{project.title}</h2>
-      <p className="text-white/60 text-sm xl:text-base line-clamp-4 flex-1">{project.description}</p>
+      <p className="text-white/60 text-sm xl:text-base line-clamp-4">{project.description}</p>
+      {project.usage && (
+        <p className="text-white/50 text-sm flex-1">
+          <span className="text-accent font-semibold">{t("work.usage")}: </span>
+          {project.usage}
+        </p>
+      )}
 
       <ul className="flex flex-wrap gap-2" aria-label="Stack">
         {project.stack.map((item, index) => (

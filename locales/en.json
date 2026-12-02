@@ -323,7 +323,7 @@
         "category": "data",
         "title": "Air Quality Imputation Dashboard",
         "description": "Dashboard to visualize and compare missing-data imputation in multivariate air-quality time series (Beijing and Shenzhen): classic methods (KNN, interpolation, moving average) versus Deep Learning models (PrisTI, SdaGrin, CoFILL).",
-        "image": "/assets/work/AQI.png",
+        "image": "/assets/work/aqi.jpg",
         "github": "https://github.com/AlbertLlica/AirQuality-Imputation-Dashboard",
         "demo": "https://airquality-imputation-dashboard.vercel.app",
         "stack": [
@@ -336,7 +336,8 @@
           {
             "name": "Echarts"
           }
-        ]
+        ],
+        "usage": "Click a city on the map to see its series and compare the imputation methods in the charts."
       },
       {
         "num": "02",
@@ -351,12 +352,16 @@
             "name": "Next.js"
           },
           {
-            "name": "FastAPI"
+            "name": "TypeScript"
           },
           {
-            "name": "PostgreSQL"
+            "name": "Tailwind CSS"
+          },
+          {
+            "name": "FastAPI"
           }
-        ]
+        ],
+        "usage": "Sign in with “Entrar como admin” or “Entrar como docente” (no password): request a room, approve it and schedule a weekly course."
       },
       {
         "num": "03",
@@ -381,7 +386,8 @@
           {
             "name": "Terraform"
           }
-        ]
+        ],
+        "usage": "Infrastructure project: the repository contains the Edge, Fog and Cloud code plus the Terraform modules."
       },
       {
         "num": "04",
@@ -392,22 +398,23 @@
         "github": "https://github.com/AlbertLlica/IoT-app-fire-detector",
         "stack": [
           {
-            "name": "Python"
-          },
-          {
-            "name": "GCP"
-          },
-          {
-            "name": "Next.js"
-          },
-          {
             "name": "Flutter"
           },
           {
-            "name": "Terraform"
+            "name": "Dart"
+          },
+          {
+            "name": "MQTT (HiveMQ)"
+          },
+          {
+            "name": "Google Cloud Storage"
+          },
+          {
+            "name": "Cloudflare Workers"
           }
         ],
-        "demo": "https://fire-detector.albertllica.workers.dev"
+        "demo": "https://fire-detector.albertllica.workers.dev",
+        "usage": "In the web demo press “Simular alerta” to see evidence capture and the event log."
       },
       {
         "num": "05",
@@ -426,7 +433,8 @@
           {
             "name": "D1 (SQLite)"
           }
-        ]
+        ],
+        "usage": "Browse the landing page and submit the contact form: the lead lands in the CRM with its sales pipeline."
       },
       {
         "num": "06",
@@ -446,11 +454,120 @@
           {
             "name": "Cloudflare"
           }
+        ],
+        "usage": "Log discontinuities per window and get the RMR instantly; export the results to CSV or JSON."
+      },
+      {
+        "num": "07",
+        "category": "data",
+        "title": "PriceIntel Peru — Price intelligence",
+        "description": "Price comparison for Peruvian e-commerce (Coolbox, Falabella, Makro, Oechsle). A polite scraping engine (robots.txt, per-domain rate limits) collects listings, matches them across stores by GTIN, MPN and text similarity, stores price history and computes a Deal Score to tell whether a discount is real.",
+        "usage": "Search for a product (e.g. “iphone 15”), open it to compare stores and check its price history. The demo uses a snapshot of about 5,600 listings.",
+        "image": "/assets/work/priceintel.jpg",
+        "demo": "https://priceintel-peru.vercel.app",
+        "stack": [
+          {
+            "name": "Python"
+          },
+          {
+            "name": "FastAPI"
+          },
+          {
+            "name": "SQLAlchemy"
+          },
+          {
+            "name": "RapidFuzz"
+          },
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "ECharts"
+          }
+        ]
+      },
+      {
+        "num": "08",
+        "category": "fullstack",
+        "title": "ChambeaPE — Job search for Peru",
+        "description": "Search engine for Peruvian public-sector job and internship openings using real data from Talento Perú (SERVIR): incremental ingestion, Spanish full-text search, SEO landing pages by region and degree with Google for Jobs structured data, email alerts and an admin panel.",
+        "usage": "Search for a role or filter by region and degree, open an opening to see requirements, salary and timeline, then follow the link to the official posting.",
+        "image": "/assets/work/chambeape.jpg",
+        "demo": "https://chambeape-omega.vercel.app",
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "PostgreSQL"
+          },
+          {
+            "name": "Drizzle ORM"
+          },
+          {
+            "name": "Node.js"
+          }
+        ]
+      },
+      {
+        "num": "09",
+        "category": "fullstack",
+        "title": "LinkU — Talent-to-company matching for UNSA",
+        "description": "Job platform for UNSA students and graduates: it represents each candidate profile with embeddings, computes compatibility with every opening, assigns a Talent Score and offers adaptive AI technical assessments. Recruiters post jobs and manage applications.",
+        "usage": "Browse openings without signing up from “Empleos”. The demo includes 274 real openings from the UNSA job board and 106 companies.",
+        "image": "/assets/work/linku.jpg",
+        "demo": "https://linku-unsa.vercel.app",
+        "stack": [
+          {
+            "name": "React"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "FastAPI"
+          },
+          {
+            "name": "SQLAlchemy"
+          },
+          {
+            "name": "OpenAI / Gemini"
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "category": "fullstack",
+        "title": "Factura SUNAT — E-invoicing for Peru",
+        "description": "App to issue electronic invoices and receipts through SUNAT's SOAP services: it builds the UBL 2.1 XML, signs it with the digital certificate, sends it and reads the receipt (CDR). Includes daily summaries, voiding, credit sales, withholdings (SPOT) and PDF with QR. Validated against SUNAT's real beta environment.",
+        "usage": "Create an account in the demo, pick the “Simulador” environment in Settings, generate a test certificate and issue a receipt. Demo data is wiped automatically.",
+        "image": "/assets/work/factura.jpg",
+        "demo": "https://factura-sunat-demo.vercel.app",
+        "stack": [
+          {
+            "name": "Node.js"
+          },
+          {
+            "name": "Fastify"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "React"
+          },
+          {
+            "name": "SQLite"
+          }
         ]
       }
     ],
     "viewCode": "View code",
-    "viewDemo": "Live demo"
+    "viewDemo": "Live demo",
+    "usage": "How to use it"
   },
   "pages": {
     "services": {

@@ -323,7 +323,7 @@
         "category": "data",
         "title": "Dashboard de Imputación de Calidad del Aire",
         "description": "Dashboard para visualizar y comparar la imputación de datos faltantes en series temporales multivariables de calidad del aire (Beijing y Shenzhen): métodos clásicos (KNN, interpolación, promedio móvil) frente a modelos de Deep Learning (PrisTI, SdaGrin, CoFILL).",
-        "image": "/assets/work/AQI.png",
+        "image": "/assets/work/aqi.jpg",
         "github": "https://github.com/AlbertLlica/AirQuality-Imputation-Dashboard",
         "demo": "https://airquality-imputation-dashboard.vercel.app",
         "stack": [
@@ -336,7 +336,8 @@
           {
             "name": "Echarts"
           }
-        ]
+        ],
+        "usage": "Haz clic en una ciudad del mapa para ver sus series y compara los métodos de imputación en los gráficos."
       },
       {
         "num": "02",
@@ -351,12 +352,16 @@
             "name": "Next.js"
           },
           {
-            "name": "FastAPI"
+            "name": "TypeScript"
           },
           {
-            "name": "PostgreSQL"
+            "name": "Tailwind CSS"
+          },
+          {
+            "name": "FastAPI"
           }
-        ]
+        ],
+        "usage": "Entra con «Entrar como admin» o «Entrar como docente» (sin contraseña): solicita un aula, apruébala y programa un curso semanal."
       },
       {
         "num": "03",
@@ -381,7 +386,8 @@
           {
             "name": "Terraform"
           }
-        ]
+        ],
+        "usage": "Proyecto de infraestructura: el repositorio incluye el código de Edge, Fog y Cloud y los módulos de Terraform."
       },
       {
         "num": "04",
@@ -392,22 +398,23 @@
         "github": "https://github.com/AlbertLlica/IoT-app-fire-detector",
         "stack": [
           {
-            "name": "Python"
-          },
-          {
-            "name": "GCP"
-          },
-          {
-            "name": "Next.js"
-          },
-          {
             "name": "Flutter"
           },
           {
-            "name": "Terraform"
+            "name": "Dart"
+          },
+          {
+            "name": "MQTT (HiveMQ)"
+          },
+          {
+            "name": "Google Cloud Storage"
+          },
+          {
+            "name": "Cloudflare Workers"
           }
         ],
-        "demo": "https://fire-detector.albertllica.workers.dev"
+        "demo": "https://fire-detector.albertllica.workers.dev",
+        "usage": "En la demo web pulsa «Simular alerta» para ver la captura de evidencia y el registro de eventos."
       },
       {
         "num": "05",
@@ -426,7 +433,8 @@
           {
             "name": "D1 (SQLite)"
           }
-        ]
+        ],
+        "usage": "Recorre la landing y envía el formulario de contacto: el lead llega al CRM con su embudo de ventas."
       },
       {
         "num": "06",
@@ -446,11 +454,120 @@
           {
             "name": "Cloudflare"
           }
+        ],
+        "usage": "Registra discontinuidades por ventana y obtén el RMR al instante; exporta los resultados a CSV o JSON."
+      },
+      {
+        "num": "07",
+        "category": "data",
+        "title": "PriceIntel Perú — Inteligencia de precios",
+        "description": "Comparador de precios del e-commerce peruano (Coolbox, Falabella, Makro, Oechsle). Un motor de scraping respetuoso (robots.txt, límites por dominio) recoge publicaciones, las empareja entre tiendas por GTIN, MPN y similitud de texto, guarda el historial de precios y calcula un Deal Score para saber si un descuento es real.",
+        "usage": "Busca un producto (p. ej. «iphone 15»), abre una ficha para comparar tiendas y revisa su historial de precios. La demo usa una instantánea de unas 5.600 publicaciones.",
+        "image": "/assets/work/priceintel.jpg",
+        "demo": "https://priceintel-peru.vercel.app",
+        "stack": [
+          {
+            "name": "Python"
+          },
+          {
+            "name": "FastAPI"
+          },
+          {
+            "name": "SQLAlchemy"
+          },
+          {
+            "name": "RapidFuzz"
+          },
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "ECharts"
+          }
+        ]
+      },
+      {
+        "num": "08",
+        "category": "fullstack",
+        "title": "ChambeaPE — Buscador de empleo en Perú",
+        "description": "Buscador de convocatorias de trabajo y prácticas del Estado peruano con datos reales de Talento Perú (SERVIR): ingesta incremental, búsqueda full-text en español, landings SEO por región y carrera con datos estructurados para Google for Jobs, alertas por correo y panel de administración.",
+        "usage": "Busca un puesto o filtra por región y carrera, abre una convocatoria para ver requisitos, sueldo y cronograma, y sigue el enlace a la publicación oficial.",
+        "image": "/assets/work/chambeape.jpg",
+        "demo": "https://chambeape-omega.vercel.app",
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "PostgreSQL"
+          },
+          {
+            "name": "Drizzle ORM"
+          },
+          {
+            "name": "Node.js"
+          }
+        ]
+      },
+      {
+        "num": "09",
+        "category": "fullstack",
+        "title": "LinkU — Conexión talento-empresa UNSA",
+        "description": "Plataforma de empleo para estudiantes y egresados de la UNSA: representa el perfil de cada candidato con embeddings, calcula su compatibilidad con cada vacante, asigna un Talent Score y ofrece evaluaciones técnicas adaptativas con IA. Los reclutadores publican ofertas y gestionan postulaciones.",
+        "usage": "Explora las vacantes sin registrarte desde «Empleos». La demo incluye 274 ofertas reales de la bolsa de trabajo UNSA y 106 empresas.",
+        "image": "/assets/work/linku.jpg",
+        "demo": "https://linku-unsa.vercel.app",
+        "stack": [
+          {
+            "name": "React"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "FastAPI"
+          },
+          {
+            "name": "SQLAlchemy"
+          },
+          {
+            "name": "OpenAI / Gemini"
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "category": "fullstack",
+        "title": "Factura SUNAT — Facturación electrónica",
+        "description": "Aplicación para emitir facturas y boletas electrónicas con los servicios SOAP de SUNAT: genera el XML UBL 2.1, lo firma con el certificado digital, lo envía y lee la constancia de recepción (CDR). Incluye resumen diario, comunicación de baja, ventas al crédito, detracciones y PDF con QR. Validada contra el entorno beta real de SUNAT.",
+        "usage": "Crea tu cuenta en la demo, elige el ambiente «Simulador» en Configuración, genera un certificado de prueba y emite una boleta. Los datos de la demo se borran solos.",
+        "image": "/assets/work/factura.jpg",
+        "demo": "https://factura-sunat-demo.vercel.app",
+        "stack": [
+          {
+            "name": "Node.js"
+          },
+          {
+            "name": "Fastify"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "React"
+          },
+          {
+            "name": "SQLite"
+          }
         ]
       }
     ],
     "viewCode": "Ver código",
-    "viewDemo": "Ver demo"
+    "viewDemo": "Ver demo",
+    "usage": "Cómo usarlo"
   },
   "pages": {
     "services": {
