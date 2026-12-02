@@ -345,6 +345,7 @@
         "description": "Dashboard de administración de horarios y usuarios en la Escuela de Estadística de la Universidad Nacional de San Agustín de Arequipa",
         "image": "/assets/work/Estadistica.png",
         "github": "https://github.com/fm1299/SchedulePlanning-front",
+        "demo": "https://horarios-estadistica-unsa.vercel.app",
         "stack": [
           {
             "name": "Next.js"
