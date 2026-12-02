@@ -342,8 +342,8 @@
         "num": "02",
         "category": "fullstack",
         "title": "Planificación de Horarios – Escuela de Estadística UNSA",
-        "description": "Dashboard de administración de horarios y usuarios en la Escuela de Estadística de la Universidad Nacional de San Agustín de Arequipa",
-        "image": "/assets/work/Estadistica.png",
+        "description": "Sistema de reservas de aulas y horarios para la Escuela de Estadística de la UNSA: los docentes solicitan aulas, el administrador aprueba o rechaza, programa cursos semanales con detección de choques y consulta reportes de ocupación.",
+        "image": "/assets/work/horarios.jpg",
         "github": "https://github.com/AlbertLlica/SchedulePlanning-front",
         "demo": "https://horarios-estadistica-unsa.vercel.app",
         "stack": [
@@ -387,8 +387,8 @@
         "num": "04",
         "category": "mobile",
         "title": "App IoT Detector de Incendios",
-        "description": "App Flutter (web/móvil) que se conecta a HiveMQ vía MQTT para capturar fotos y audio, subirlos a Google Cloud Storage y mostrar las URLs, con previsualización en móvil; requiere Flutter 3.10+, permisos de cámara, micrófono e internet, usando service account solo para pruebas.",
-        "image": "/assets/work/mobile.png",
+        "description": "App Flutter (web/móvil) que recibe las alertas de un sensor de fuego por MQTT (HiveMQ) y captura automáticamente foto y audio como evidencia, subiéndolos a Google Cloud Storage con URLs firmadas. La demo web incluye un simulador de alertas.",
+        "image": "/assets/work/fire-detector.jpg",
         "github": "https://github.com/AlbertLlica/IoT-app-fire-detector",
         "stack": [
           {
@@ -406,7 +406,8 @@
           {
             "name": "Terraform"
           }
-        ]
+        ],
+        "demo": "https://fire-detector.albertllica.workers.dev"
       },
       {
         "num": "05",
