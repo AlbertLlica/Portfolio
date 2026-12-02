@@ -322,7 +322,7 @@
         "num": "01",
         "category": "data",
         "title": "Air Quality Imputation Dashboard",
-        "description": "Visualizer for Multivariable Time Series Data Imputation with Air Quality datasets using Deep Learning models",
+        "description": "Dashboard to visualize and compare missing-data imputation in multivariate air-quality time series (Beijing and Shenzhen): classic methods (KNN, interpolation, moving average) versus Deep Learning models (PrisTI, SdaGrin, CoFILL).",
         "image": "/assets/work/AQI.png",
         "github": "https://github.com/AlbertLlica/AirQuality-Imputation-Dashboard",
         "demo": "https://airquality-imputation-dashboard.vercel.app",
