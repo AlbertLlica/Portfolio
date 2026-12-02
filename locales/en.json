@@ -344,7 +344,7 @@
         "title": "Schedule Planning – UNSA Statistics School",
         "description": "Schedule and user management dashboard for the Statistics School at Universidad Nacional de San Agustín, Arequipa",
         "image": "/assets/work/Estadistica.png",
-        "github": "https://github.com/fm1299/SchedulePlanning-front",
+        "github": "https://github.com/AlbertLlica/SchedulePlanning-front",
         "demo": "https://horarios-estadistica-unsa.vercel.app",
         "stack": [
           {
