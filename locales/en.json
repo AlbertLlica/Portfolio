@@ -407,6 +407,45 @@
             "name": "Terraform"
           }
         ]
+      },
+      {
+        "num": "05",
+        "category": "fullstack",
+        "title": "CapiCode – Landing & CRM",
+        "description": "Website for a software studio with local SEO and a contact form that sends leads to a custom CRM with a sales pipeline, notes and follow-ups. Deployed on Cloudflare Workers with a D1 database.",
+        "image": "/assets/work/capicode.jpg",
+        "demo": "https://capicode-landing.albertllica.workers.dev",
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "Cloudflare Workers"
+          },
+          {
+            "name": "D1 (SQLite)"
+          }
+        ]
+      },
+      {
+        "num": "06",
+        "category": "data",
+        "title": "Geomechanical Window Mapping",
+        "description": "Tool to log rock-mass discontinuities in mining and compute RMR'89 and RMR'76, with CSV and JSON export. Runs entirely in the browser.",
+        "image": "/assets/work/mapeo.jpg",
+        "github": "https://github.com/AlbertLlica/mapeo",
+        "demo": "https://mapeo-geomecanico.albertllica.workers.dev",
+        "stack": [
+          {
+            "name": "JavaScript"
+          },
+          {
+            "name": "Python / Streamlit"
+          },
+          {
+            "name": "Cloudflare"
+          }
+        ]
       }
     ],
     "viewCode": "View code",

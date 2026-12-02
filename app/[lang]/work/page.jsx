@@ -37,6 +37,7 @@ const ProjectCard = ({ project, t }) => (
       </ul>
 
       <div className="flex flex-wrap gap-3 pt-2">
+        {project.github && (
         <a
           href={project.github}
           target="_blank"
@@ -47,6 +48,7 @@ const ProjectCard = ({ project, t }) => (
           <BsGithub aria-hidden="true" />
           {t("work.viewCode")}
         </a>
+        )}
         {project.demo && (
           <a
             href={project.demo}
