@@ -464,6 +464,7 @@
         "description": "Price comparison for Peruvian e-commerce (Coolbox, Falabella, Makro, Oechsle). A polite scraping engine (robots.txt, per-domain rate limits) collects listings, matches them across stores by GTIN, MPN and text similarity, stores price history and computes a Deal Score to tell whether a discount is real.",
         "usage": "Search for a product (e.g. “iphone 15”), open it to compare stores and check its price history. The demo uses a snapshot of about 5,600 listings.",
         "image": "/assets/work/priceintel.jpg",
+        "github": "https://github.com/AlbertLlica/priceintel-peru",
         "demo": "https://priceintel-peru.vercel.app",
         "stack": [
           {
@@ -493,6 +494,7 @@
         "description": "Search engine for Peruvian public-sector job and internship openings using real data from Talento Perú (SERVIR): incremental ingestion, Spanish full-text search, SEO landing pages by region and degree with Google for Jobs structured data, email alerts and an admin panel.",
         "usage": "Search for a role or filter by region and degree, open an opening to see requirements, salary and timeline, then follow the link to the official posting.",
         "image": "/assets/work/chambeape.jpg",
+        "github": "https://github.com/AlbertLlica/chambeape",
         "demo": "https://chambeape-omega.vercel.app",
         "stack": [
           {
@@ -545,6 +547,7 @@
         "description": "App to issue electronic invoices and receipts through SUNAT's SOAP services: it builds the UBL 2.1 XML, signs it with the digital certificate, sends it and reads the receipt (CDR). Includes daily summaries, voiding, credit sales, withholdings (SPOT) and PDF with QR. Validated against SUNAT's real beta environment.",
         "usage": "Create an account in the demo, pick the “Simulador” environment in Settings, generate a test certificate and issue a receipt. Demo data is wiped automatically.",
         "image": "/assets/work/factura.jpg",
+        "github": "https://github.com/AlbertLlica/factura-sunat",
         "demo": "https://factura-sunat-demo.vercel.app",
         "stack": [
           {

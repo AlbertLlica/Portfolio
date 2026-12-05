@@ -464,6 +464,7 @@
         "description": "Comparador de precios del e-commerce peruano (Coolbox, Falabella, Makro, Oechsle). Un motor de scraping respetuoso (robots.txt, límites por dominio) recoge publicaciones, las empareja entre tiendas por GTIN, MPN y similitud de texto, guarda el historial de precios y calcula un Deal Score para saber si un descuento es real.",
         "usage": "Busca un producto (p. ej. «iphone 15»), abre una ficha para comparar tiendas y revisa su historial de precios. La demo usa una instantánea de unas 5.600 publicaciones.",
         "image": "/assets/work/priceintel.jpg",
+        "github": "https://github.com/AlbertLlica/priceintel-peru",
         "demo": "https://priceintel-peru.vercel.app",
         "stack": [
           {
@@ -493,6 +494,7 @@
         "description": "Buscador de convocatorias de trabajo y prácticas del Estado peruano con datos reales de Talento Perú (SERVIR): ingesta incremental, búsqueda full-text en español, landings SEO por región y carrera con datos estructurados para Google for Jobs, alertas por correo y panel de administración.",
         "usage": "Busca un puesto o filtra por región y carrera, abre una convocatoria para ver requisitos, sueldo y cronograma, y sigue el enlace a la publicación oficial.",
         "image": "/assets/work/chambeape.jpg",
+        "github": "https://github.com/AlbertLlica/chambeape",
         "demo": "https://chambeape-omega.vercel.app",
         "stack": [
           {
@@ -545,6 +547,7 @@
         "description": "Aplicación para emitir facturas y boletas electrónicas con los servicios SOAP de SUNAT: genera el XML UBL 2.1, lo firma con el certificado digital, lo envía y lee la constancia de recepción (CDR). Incluye resumen diario, comunicación de baja, ventas al crédito, detracciones y PDF con QR. Validada contra el entorno beta real de SUNAT.",
         "usage": "Crea tu cuenta en la demo, elige el ambiente «Simulador» en Configuración, genera un certificado de prueba y emite una boleta. Los datos de la demo se borran solos.",
         "image": "/assets/work/factura.jpg",
+        "github": "https://github.com/AlbertLlica/factura-sunat",
         "demo": "https://factura-sunat-demo.vercel.app",
         "stack": [
           {
