@@ -462,7 +462,7 @@
         "category": "data",
         "title": "PriceIntel Peru — Price intelligence",
         "description": "Price comparison for Peruvian e-commerce (Coolbox, Falabella, Makro, Oechsle). A polite scraping engine (robots.txt, per-domain rate limits) collects listings, matches them across stores by GTIN, MPN and text similarity, stores price history and computes a Deal Score to tell whether a discount is real.",
-        "usage": "Search for a product (e.g. “iphone 15”), open it to compare stores and check its price history. The demo uses a snapshot of about 5,600 listings.",
+        "usage": "Search for a product (e.g. “iphone 15”), open it to compare stores and check its price history. Prices refresh every hour from a server on Oracle Cloud.",
         "image": "/assets/work/priceintel.jpg",
         "github": "https://github.com/AlbertLlica/priceintel-peru",
         "demo": "https://priceintel-peru.vercel.app",
@@ -484,6 +484,9 @@
           },
           {
             "name": "ECharts"
+          },
+          {
+            "name": "Oracle Cloud"
           }
         ]
       },
@@ -492,7 +495,7 @@
         "category": "fullstack",
         "title": "ChambeaPE — Job search for Peru",
         "description": "Search engine for Peruvian public-sector job and internship openings using real data from Talento Perú (SERVIR): incremental ingestion, Spanish full-text search, SEO landing pages by region and degree with Google for Jobs structured data, email alerts and an admin panel.",
-        "usage": "Search for a role or filter by region and degree, open an opening to see requirements, salary and timeline, then follow the link to the official posting.",
+        "usage": "Search for a role or filter by region and degree, open an opening to see requirements, salary and timeline, then follow the link to the official posting. Openings refresh several times a day.",
         "image": "/assets/work/chambeape.jpg",
         "github": "https://github.com/AlbertLlica/chambeape",
         "demo": "https://chambeape-omega.vercel.app",
@@ -511,6 +514,9 @@
           },
           {
             "name": "Node.js"
+          },
+          {
+            "name": "Oracle Cloud"
           }
         ]
       },
