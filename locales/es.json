@@ -572,11 +572,93 @@
             "name": "SQLite"
           }
         ]
+      },
+      {
+        "num": "11",
+        "category": "fullstack",
+        "title": "TRIADE — Web y ERP para constructora",
+        "description": "Plataforma de Constructora Triade (Arequipa) en producción: web pública con proyectos en venta y portal de clientes, y un ERP interno para el expediente documental de cada obra, planificación con Gantt y Kanban, evaluación económica del proyecto, ejecución de obra con fotos, colaboradores y control de asistencia.",
+        "usage": "Visita el sitio público. El ERP es de uso interno: abajo hay capturas con datos de prueba.",
+        "image": "/assets/work/triade.jpg",
+        "demo": "https://www.constructoratriade.com",
+        "isSite": true,
+        "gallery": [
+          {
+            "src": "/assets/work/triade-erp.jpg",
+            "caption": "ERP · Gestión de proyecto"
+          },
+          {
+            "src": "/assets/work/triade-erp-dashboard.jpg",
+            "caption": "ERP · Dashboard"
+          }
+        ],
+        "stack": [
+          {
+            "name": "Astro"
+          },
+          {
+            "name": "React"
+          },
+          {
+            "name": "Django REST"
+          },
+          {
+            "name": "PostgreSQL"
+          },
+          {
+            "name": "Nginx"
+          },
+          {
+            "name": "Cloudflare R2"
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "category": "fullstack",
+        "title": "Tuna de Ingenierías UNSA — Web y ERP/CRM",
+        "description": "Sitio de la Tuna de Ingenierías de la UNSA con presentaciones, repertorio, galería y formulario de cotización que crea prospectos, más un ERP/CRM con roles para gestionar clientes, contratos y cobros, agenda de presentaciones, flujo de caja, inventario de instrumentos y miembros.",
+        "usage": "Visita el sitio público y pide una cotización. El ERP es de uso interno: abajo hay capturas con datos de prueba.",
+        "image": "/assets/work/tuna.jpg",
+        "demo": "https://tunaingenieriasunsa.com",
+        "isSite": true,
+        "gallery": [
+          {
+            "src": "/assets/work/tuna-erp.jpg",
+            "caption": "ERP · Resumen"
+          },
+          {
+            "src": "/assets/work/tuna-erp-contratos.jpg",
+            "caption": "ERP · Contratos"
+          }
+        ],
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "Tailwind CSS"
+          },
+          {
+            "name": "Drizzle ORM"
+          },
+          {
+            "name": "Turso"
+          },
+          {
+            "name": "Cloudflare Workers"
+          }
+        ]
       }
     ],
     "viewCode": "Ver código",
     "viewDemo": "Ver demo",
-    "usage": "Cómo usarlo"
+    "usage": "Cómo usarlo",
+    "viewSite": "Ver sitio",
+    "gallery": "Capturas del ERP"
   },
   "pages": {
     "services": {

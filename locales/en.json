@@ -572,11 +572,93 @@
             "name": "SQLite"
           }
         ]
+      },
+      {
+        "num": "11",
+        "category": "fullstack",
+        "title": "TRIADE — Website and ERP for a construction company",
+        "description": "Live platform for Constructora Triade (Arequipa): a public website with projects for sale and a client portal, plus an internal ERP for each site's document file, Gantt and Kanban planning, project financial evaluation, construction progress with photos, staff and attendance tracking.",
+        "usage": "Visit the public website. The ERP is internal: screenshots with test data are shown below.",
+        "image": "/assets/work/triade.jpg",
+        "demo": "https://www.constructoratriade.com",
+        "isSite": true,
+        "gallery": [
+          {
+            "src": "/assets/work/triade-erp.jpg",
+            "caption": "ERP · Project management"
+          },
+          {
+            "src": "/assets/work/triade-erp-dashboard.jpg",
+            "caption": "ERP · Dashboard"
+          }
+        ],
+        "stack": [
+          {
+            "name": "Astro"
+          },
+          {
+            "name": "React"
+          },
+          {
+            "name": "Django REST"
+          },
+          {
+            "name": "PostgreSQL"
+          },
+          {
+            "name": "Nginx"
+          },
+          {
+            "name": "Cloudflare R2"
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "category": "fullstack",
+        "title": "UNSA Engineering Tuna — Website and ERP/CRM",
+        "description": "Website for the UNSA Engineering Tuna (student music ensemble) with performances, repertoire, gallery and a quote form that creates leads, plus a role-based ERP/CRM to manage clients, contracts and payments, the performance calendar, cash flow, instrument inventory and members.",
+        "usage": "Visit the public website and request a quote. The ERP is internal: screenshots with test data are shown below.",
+        "image": "/assets/work/tuna.jpg",
+        "demo": "https://tunaingenieriasunsa.com",
+        "isSite": true,
+        "gallery": [
+          {
+            "src": "/assets/work/tuna-erp.jpg",
+            "caption": "ERP · Overview"
+          },
+          {
+            "src": "/assets/work/tuna-erp-contratos.jpg",
+            "caption": "ERP · Contracts"
+          }
+        ],
+        "stack": [
+          {
+            "name": "Next.js"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "Tailwind CSS"
+          },
+          {
+            "name": "Drizzle ORM"
+          },
+          {
+            "name": "Turso"
+          },
+          {
+            "name": "Cloudflare Workers"
+          }
+        ]
       }
     ],
     "viewCode": "View code",
     "viewDemo": "Live demo",
-    "usage": "How to use it"
+    "usage": "How to use it",
+    "viewSite": "Visit site",
+    "gallery": "ERP screenshots"
   },
   "pages": {
     "services": {

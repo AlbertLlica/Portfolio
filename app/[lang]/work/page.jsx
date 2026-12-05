@@ -36,6 +36,35 @@ const ProjectCard = ({ project, t }) => (
         </p>
       )}
 
+      {project.gallery?.length > 0 && (
+        <div>
+          <p className="text-white/50 text-xs uppercase tracking-wider mb-2">{t("work.gallery")}</p>
+          <div className="grid grid-cols-2 gap-2">
+            {project.gallery.map((shot) => (
+              <a
+                key={shot.src}
+                href={shot.src}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group/shot relative aspect-[16/10] overflow-hidden rounded-md border border-white/10 hover:border-accent transition-colors"
+                title={shot.caption}
+              >
+                <Image
+                  src={shot.src}
+                  alt={shot.caption}
+                  fill
+                  sizes="(min-width: 1200px) 260px, 45vw"
+                  className="object-cover object-top transition-transform duration-500 group-hover/shot:scale-[1.04]"
+                />
+                <span className="absolute inset-x-0 bottom-0 bg-black/70 px-2 py-1 text-[11px] text-white/80">
+                  {shot.caption}
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+
       <ul className="flex flex-wrap gap-2" aria-label="Stack">
         {project.stack.map((item, index) => (
           <li key={index} className="chip">{item.name}</li>
@@ -63,7 +92,7 @@ const ProjectCard = ({ project, t }) => (
             className="inline-flex items-center gap-2 rounded-full bg-accent text-primary px-5 h-[40px]
             font-primary text-sm font-semibold hover:bg-accent-hover transition-colors"
           >
-            {t("work.viewDemo")}
+            {project.isSite ? t("work.viewSite") : t("work.viewDemo")}
             <FiArrowUpRight aria-hidden="true" />
           </a>
         )}
