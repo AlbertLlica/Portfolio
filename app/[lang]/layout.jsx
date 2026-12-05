@@ -37,6 +37,7 @@ export async function generateMetadata({ params }) {
   const { meta } = dictionaries[lang] || dictionaries.en;
 
   return {
+    metadataBase: new URL("https://albertllica.vercel.app"),
     title: meta.title,
     description: meta.description,
     alternates: {
